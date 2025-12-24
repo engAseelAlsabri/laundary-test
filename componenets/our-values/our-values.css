@@ -1,0 +1,98 @@
+/* our-values start */
+.our-values {
+  width: 100%;
+  background-color: #fafcff;
+  padding: 60px 0 40px 0;
+  margin-bottom: 20px;
+}
+
+.our-values-container {
+  display: flex;
+  /* flex-wrap: wrap; */
+  gap: 20px;
+
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .our-values-container {
+    flex-wrap: wrap;
+  };
+}
+
+.our-values .vallue-container {
+  background-color: white;
+  max-width: 300px;
+  min-height: 218px;
+  border: 1px solid gainsboro;
+  align-items: center;
+  text-align: center;
+  border-radius: 5px;
+  position: relative;
+  margin-bottom: 20px;
+  z-index: 1;
+}
+
+
+@media (min-width: 768px) {
+  .our-values .vallue-container{
+      width:300px;
+      min-height: 250px;
+  }
+}
+
+@media (min-width: 455px) and (max-width:659px) {
+  .our-values-container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    /* width: auto; */
+    /* min-height: 209px; */
+  }
+
+  .our-values .vallue-container{
+      /* width:300px; */
+    max-height: 280px;
+  }
+}
+
+.our-values .vallue-container:hover {
+  background-color: var(--light-blue);
+  color: white;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+.our-values .vallue-container .icon-container {
+  color: var(--light-blue);
+  background-color: white;
+  border: 1px solid gainsboro;
+  padding: 15px 20px;
+  border-radius: 50%;
+  position: absolute;
+  top: -30px;
+  left: 40%;
+  margin-bottom: 20px;
+  transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.our-values .vallue-container .icon-container i {
+  font-size: 20px;
+}
+
+.our-values .vallue-container:hover .icon-container {
+  border: 1px solid var(--light-blue);
+  transform: scale(1.1);
+}
+
+.our-values .vallue-container .vallue-content {
+  margin-top: 20px;
+  padding: 10px;
+}
+
+.vallue-content h2 {
+  color: var(--light-blue);
+}
+
+.our-values .vallue-container:hover .vallue-content h2 {
+  color: white;
+}
+/* our-values end */

@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet" />
+    <!-- Header -->
+    <link rel="stylesheet" href="componenets/header/header.css" />
+
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <!-- Happy Customer -->
+    <link rel="stylesheet" href="componenets/happy-customer/happy-customer.css" />
+
+    <!-- Our Values -->
+    <link rel="stylesheet" href="componenets/our-values/our-values.css" />
+
+    <!-- Services -->
+    <link rel="stylesheet" href="componenets/services/services.css" />
+
+    <!-- Services -->
+    <link rel="stylesheet" href="componenets/call/call.css" />
+
+    <!-- About  -->
+    <link rel="stylesheet" href="componenets/about/about.css" />
+
+    <!-- Our Customers -->
+    <link rel="stylesheet" href="componenets/our-customers/our-customers.css" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <title>مغاسل الذهبية</title>
+  </head>
+
+  <body>
+    <!-- Header Start -->
+    <div id="header-root"></div>
+    <!-- Header End -->
+
+    <section class="home">
+      <div class="bubbles-header-under">
+        <img src="./assest/images/back.png" alt="" />
+      </div>
+      <!-- <div class="home-effects">
+        <div class="image-line-right">
+          <img src="./assest/images/home-line-right.png" alt="" />
+        </div>
+
+        <div class="image-bubbles-right">
+          <img src="./assest/images/bubbles-header-right.png" alt="" />
+        </div>
+
+        <div class="image-bubbles-left">
+          <img src="./assest/images/image-bubbles-left.png" alt="" />
+        </div>
+      </div> -->
+
+      <div class="container container-home">
+        <div class="home-text">
+          <h1>المغاسل الذهبية السريعة</h1>
+          <h5>
+            مغسلــــة مركزية متخصصة في غسيل الملابس والسجاد والبطاطين ومفارش
+            الفنادق والشقق المخــــــدومة وقصـــــــــــــور الأفــــــراح
+            والتعاقدات
+          </h5>
+        </div>
+
+        <section class="orbit-section">
+          <div class="orbit-wrapper" id="orbit">
+            <!-- ديكور أنصاف الدوائر في الداخل -->
+            <div class="orbit-decor">
+              <div class="semi semi-1"></div>
+              <div class="semi semi-2"></div>
+              <div class="semi semi-3"></div>
+            </div>
+
+            <!-- الكارد في المنتصف -->
+            <div class="orbit-center-card">
+              <div class="orbit-center-avatar">
+                <img id="orbitCenterImg" src="assest/images/header_logo.png" alt="Current" />
+              </div>
+
+              <!-- أيقونات السوشيال (تظهر فقط مع أول صورة عن طريق JS) -->
+              <div class="orbit-social">
+                <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              </div>
+            </div>
+
+            <!-- الصور الصغيرة على المسار الخارجي -->
+            <div class="orbit-ring">
+              <!-- غيّر مسارات الصور حسب صورك -->
+              <button class="orbit-item active" data-img="assest/images/header_logo.png">
+                <span class="orbit-thumb">
+                  <img src="assest/images/header_logo.png" alt="" />
+                </span>
+              </button>
+
+              <button class="orbit-item" data-img="assest/images/Asset 1.jpg">
+                <span class="orbit-thumb">
+                  <img src="assest/images/Asset 1.jpg" alt="" />
+                </span>
+
+
+              </button>
+
+              <button class="orbit-item" data-img="assest/images/home-img/ser-7.jpg">
+                <span class="orbit-thumb">
+                  <img src="assest/images/home-img/ser-07.jpg" alt="" />
+                </span>
+              </button>
+
+              <button class="orbit-item" data-img="assest/images/p4.jpg">
+                <span class="orbit-thumb">
+                  <img src="assest/images/p4.jpg" alt="" />
+                </span>
+              </button>
+
+              <button class="orbit-item" data-img="assest/images/p5.jpg">
+                <span class="orbit-thumb">
+                  <img src="assest/images/p5.jpg" alt="" />
+                </span>
+              </button>
+
+              <button class="orbit-item" data-img="assest/images/p6.jpg">
+                <span class="orbit-thumb">
+                  <img src="assest/images/p6.jpg" alt="" />
+                </span>
+              </button>
+
+              <button class="orbit-item" data-img="assest/images/p7.jpg">
+                <span class="orbit-thumb">
+                  <img src="assest/images/p7.jpg" alt="" />
+                </span>
+              </button>
+
+              <button class="orbit-item" data-img="assest/images/p8.jpg">
+                <span class="orbit-thumb">
+                  <img src="assest/images/p8.jpg" alt="" />
+                </span>
+              </button>
+            </div>
+
+            <!-- لمعات صغيرة اختيارية -->
+            <div class="sparkles" aria-hidden="true">
+              <span></span><span></span><span></span><span></span>
+            </div>
+          </div>
+        </section>
+        <!-- <div class="home-image">
+          <img src="./assest/images/home-machine.png" alt="" />
+        </div> -->
+      </div>
+    </section>
+
+    <!-- Happy Customer Start -->
+    <div id="happy-root"></div>
+    <!-- Happy Customer End -->
+
+    <!-- About Start -->
+    <div id="about-root"></div>
+    <!-- About End -->
+
+    <!-- our-values Start -->
+    <div id="our-values"></div>
+    <!-- our-values End -->
+
+    <!-- Service Start -->
+    <div id="services"></div>
+    <!-- Service End -->
+
+    <!-- Call Start -->
+    <div id="call"></div>
+    <!-- Call End -->
+
+    <!-- Our Customer Start -->
+    <!-- <div id="our-customers"></div> -->
+
+    <div class="container customer">
+      <div class="center-box">
+        <h1>عمــلاءنـــــا</h1>
+        <h4>نفخر في مغاسل الذهبية السريعة بشراكاتنا الواسعة مع نخبة من العملاء من مختلف القطاعات، الذين اختاروا خدماتنا
+          اعتماداً على جودة أعمالنا وموثوقيتنا العالية.</h4>
+      </div>
+      <div class=" customer-grid">
+        <!-- row one -->
+        <div class="squer"><img src="./assest/customer/cus01.png" alt=""></div>
+        <div class="squer"></div>
+        <div class="squer-bor-right"></div>
+        <div class="squer"></div>
+        <div class="circule"></div>
+        <div class="squer-bor-but-left"><img src="./assest/customer/cus02.jpg" alt=""></div>
+        <div class="squer-bor-but-right"></div>
+        <div class="squer-bor-left"></div>
+        <div class="squer-bor-right"></div>
+        <div class="circule"><img src="./assest/customer/cus03.svg" alt=""></div>
+        <div class="squer"></div>
+        <div class="egg"><img src="./assest/customer/cus04.jpg" alt=""></div>
+
+
+        <!-- row tow -->
+        <div class="squer"></div>
+        <div class="squer-bor-but-right"></div>
+        <div class="circule"></div>
+        <div class="squer-bor-left"></div>
+        <div class="squer"></div>
+        <div class="squer-bor-but-left"></div>
+        <div class="squer"></div>
+        <div class="circule"></div>
+        <div class="squer-bor-right"></div>
+        <div class="squer"></div>
+        <div class="squer"></div>
+        <div class="egg"></div>
+
+        <!-- row three -->
+        <div class="circule"></div>
+        <div class="squer"></div>
+        <div class="squer-bor-but-right"></div>
+        <div class="squer"></div>
+        <div class="squer-bor-left"></div>
+        <div class="squer"></div>
+        <div class="squer-bor-but-left"></div>
+        <div class="squer-bor-left"></div>
+        <div class="squer-bor-right"></div>
+        <div class="squer"></div>
+        <div class="circule"></div>
+        <div class="egg"></div>
+
+        <!-- row four -->
+        <div class="egg"></div>
+        <div class="squer"></div>
+        <div class="circule"></div>
+        <div class="squer-bor-right"></div>
+        <div class="squer-bor-left"></div>
+        <div class="squer-bor-but-left"></div>
+        <div class="squer-bor-but-top"></div>
+        <div class="circule"></div>
+        <div class="squer"></div>
+        <div class="squer-bor-right"></div>
+        <div class="squer"></div>
+        <div class="squer"></div>
+
+        <!-- row five -->
+        <div class="squer-bor-but-right"></div>
+        <div class="circule"></div>
+        <div class="squer-bor-right"></div>
+        <div class="squer-bor-left"></div>
+        <div class="squer"></div>
+        <div class="squer-bor-but-left"></div>
+        <div class="circule"></div>
+        <div class="squer-bor-but-top"></div>
+        <div class="squer-bor-right"></div>
+        <div class="squer"></div>
+        <div class="egg"></div>
+        <div class="circule"></div>
+
+      </div>
+    </div>
+
+    <script>
+      const images = [
+        "./assest/customer/cus05.png",
+        "./assest/customer/cus06.jpeg",
+        "./assest/customer/cus07.svg",
+        "./assest/customer/cus08.jpg",
+        "./assest/customer/cus09.png",
+        // "./assest/customer/cus10.pdf",
+        "./assest/customer/cus11.gif",
+        "./assest/customer/cus12.jpg",
+        "./assest/customer/cus13.jpg",
+        // "./assest/customer/cus14.pdf",
+        // "./assest/customer/cus15.avif",
+        "./assest/customer/cus16.png",
+        "./assest/customer/cus17.png",
+        "./assest/customer/cus18.svg",
+        "./assest/customer/cus19.svg",
+        "./assest/customer/cus20.jpg",
+        "./assest/customer/cus21.png",
+        "./assest/customer/cus22.png",
+        "./assest/customer/cus23.png",
+        "./assest/customer/cus24.png",
+        "./assest/customer/cus25.png",
+        "./assest/customer/cus26.jpeg",
+        "./assest/customer/cus27.jpg",
+        "./assest/customer/cus28.png",
+        "./assest/customer/cus29.png",
+      ];
+
+      const colors = ["gainsboro", "white", "#714b67", "#1195ff"];
+
+      const gridItems = document.querySelectorAll(".customer-grid > div");
+
+      // تهيئة أولية: بعض العناصر صور، بعضهم ألوان
+      gridItems.forEach(item => {
+        const useImage = Math.random() > 0.3;
+        item.innerHTML = ""; // إزالة محتوى سابق
+        if (useImage) {
+          const img = document.createElement("img");
+          img.src = images[Math.floor(Math.random() * images.length)];
+          img.style.opacity = 1;
+          img.style.transition = "opacity 1s ease";
+          item.appendChild(img);
+        } else {
+          item.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+        }
+      });
+
+      // كل ثانية نغيّر صورتين أو ثلاث بشكل عشوائي
+      setInterval(() => {
+        const shuffled = [...gridItems].sort(() => 0.5 - Math.random()).slice(0, 3);
+        shuffled.forEach(item => {
+          const useImage = Math.random() > 0.3;
+          item.innerHTML = "";
+          if (useImage) {
+            item.style.backgroundColor = "transparent";
+            const img = document.createElement("img");
+            img.src = images[Math.floor(Math.random() * images.length)];
+            img.style.opacity = 0;
+            img.style.transition = "opacity 1s ease";
+            item.appendChild(img);
+            setTimeout(() => { img.style.opacity = 1; }, 50);
+          } else {
+            item.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+          }
+        });
+      }, 1000);
+    </script>
+    <!-- Our Customer End -->
+
+    <!-- coustomer say start -->
+    <div class="customer-say">
+      <div class="say-text">
+        <h2>اراء عمــلاءنـــــا</h2>
+      </div>
+
+      <div class="container say-wrapper">
+
+        <div class="swiper mySwiper">
+          <div class="swiper-wrapper">
+
+            <div class="swiper-slide say-container">
+              <div class="say-image">
+                <img src="./assest/customer/brand-03.webp" alt="">
+              </div>
+              <div class="say-text-container">
+                <h3>اصيل الصبري</h3>
+                <p>من اجمل التعامل وافضل المغاسل في المملكة. نتمنئ لكم كل الخير والاوفيقي واللسداد</p>
+              </div>
+              <div class="say-start">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <div class="swiper-slide say-container">
+              <div class="say-image">
+                <img src="./assest/customer/brand-03.webp" alt="">
+              </div>
+              <div class="say-text-container">
+                <h3>اصيل الصبري</h3>
+                <p>من اجمل التعامل وافضل المغاسل في المملكة. نتمنئ لكم كل الخير والاوفيقي واللسداد</p>
+              </div>
+              <div class="say-start">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <div class="swiper-slide say-container">
+              <div class="say-image">
+                <img src="./assest/customer/brand-03.webp" alt="">
+              </div>
+              <div class="say-text-container">
+                <h3>اصيل الصبري</h3>
+                <p>من اجمل التعامل وافضل المغاسل في المملكة. نتمنئ لكم كل الخير والاوفيقي واللسداد</p>
+              </div>
+              <div class="say-start">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <div class="swiper-slide say-container">
+              <div class="say-image">
+                <img src="./assest/customer/brand-03.webp" alt="">
+              </div>
+              <div class="say-text-container">
+                <h3>اصيل الصبري</h3>
+                <p>من اجمل التعامل وافضل المغاسل في المملكة. نتمنئ لكم كل الخير والاوفيقي واللسداد</p>
+              </div>
+              <div class="say-start">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <div class="swiper-slide say-container">
+              <div class="say-image">
+                <img src="./assest/customer/brand-03.webp" alt="">
+              </div>
+              <div class="say-text-container">
+                <h3>اصيل الصبري</h3>
+                <p>من اجمل التعامل وافضل المغاسل في المملكة. نتمنئ لكم كل الخير والاوفيقي واللسداد</p>
+              </div>
+              <div class="say-start">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+            <div class="swiper-slide say-container">
+              <div class="say-image">
+                <img src="./assest/customer/brand-03.webp" alt="">
+              </div>
+              <div class="say-text-container">
+                <h3>اصيل الصبري</h3>
+                <p>من اجمل التعامل وافضل المغاسل في المملكة. نتمنئ لكم كل الخير والاوفيقي واللسداد</p>
+              </div>
+              <div class="say-start">
+                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i
+                  class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+              </div>
+            </div>
+
+
+
+
+
+          </div>
+
+          <div class="swiper-pagination"></div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+      var swiper = new Swiper(".mySwiper", {
+        slidesPerView: 3,
+        spaceBetween: 40,
+        loop: true,
+        autoplay: {
+          delay: 3000,
+          disableOnInteraction: true,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+
+        },
+        breakpoints: {
+          0: { slidesPerView: 1 },
+          768: { slidesPerView: 2 },
+          992: { slidesPerView: 3 },
+        },
+      });
+    </script>
+
+    <!-- coustomer say end -->
+
+    <!-- Contact Start -->
+    <div class="contact">
+      <h2>تواصل معنا</h2>
+      <div class="container con-contact">
+        <div class="contact-form">
+          <form class="form" action="#">
+            <input type="text" placeholder="الاسم">
+            <input type="email" placeholder="البريد الالكتروني">
+            <textarea name="message" rows="6" id="#" placeholder="نص الرساله"></textarea>
+            <button>ارســـــال</button>
+          </form>
+        </div>
+
+        <div class="map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3717.7640457101047!2d40.4281206!3d21.2808056!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x15ea27a2a35801bd%3A0xafd6fca550bf589!2z2YXYutin2LPZhCDYp9mE2LDZh9io2YrYqSDYp9mE2LPYsdmK2LnYqQ!5e0!3m2!1sar!2ssa!4v1766086805055!5m2!1sar!2ssa"
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+      </div>
+
+      <div class="container social">
+        <div class="so-item">
+          <div class="item-text">
+            <h5>Location</h5>
+            <p>Taif,KSA</p>
+          </div>
+          <i class="fa-solid fa-map-location-dot"></i>
+
+        </div>
+
+        <div class="so-item">
+          <div class="item-text">
+            <h5>Email</h5>
+            <p>goldfastlaundries@gmail.com</p>
+          </div>
+          <i class="fa-regular fa-envelope"></i>
+
+        </div>
+
+        <div class="so-item">
+          <div class="item-text">
+            <h5>Call</h5>
+            <p style="direction: ltr;">(+966) 12 732 4050</p>
+          </div>
+          <i class="fa-solid fa-phone-volume" style="font-size: 25px;"></i>
+
+        </div>
+      </div>
+
+      <div class="container email-contact">
+        <div class="email-send">
+          <button><i class="fa-solid fa-paper-plane"></i></button>
+          <input type="email" placeholder="Enter Email">
+
+        </div>
+        <div class="em-text">
+          <h2>Subscribe To Our News Letter</h2>
+          <p>Subscribe our news letter to get
+            latest news and updates</p>
+        </div>
+
+      </div>
+    </div>
+    <!-- Contact End -->
+
+    <!-- Footer Start -->
+    <footer class="site-footer" id="contact">
+      <div class="container footer-grid">
+        <!-- الشعار + أوقات العمل + السوشال -->
+        <div class="footer-col footer-brand">
+          <div class="footer-logo">
+            <img src="assest/images/header_logo.png" alt="مغاسل الذهبية السريعة" />
+          </div>
+          <p class="footer-hours">
+            نخدمكم طوال الأسبوع من السبت إلى الخميس<br />
+            من 9 صباحاً حتى 11 مساءً،<br />
+            وفي يوم الجمعة من 4 عصراً حتى 11:30 مساءً.
+          </p>
+
+          <div class="footer-social">
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-snapchat"></i></a>
+            <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- روابط سريعة -->
+        <div class="footer-col">
+          <h4>روابط سريعة</h4>
+          <ul class="footer-links">
+            <li><a href="#about">الـــرئـيسيــــــــــــة</a></li>
+            <li><a href="#about">مـــن نحــــــــــــــن</a></li>
+            <li><a href="#values">قــيـمنــــــــــــــــــــا</a></li>
+            <li><a href="#services">خـدمــاتنــــــــــــــــا</a></li>
+            <li><a href="#services">عمــلاءنــــــــــــــــا</a></li>
+            <!-- <li><a href="#clients">آراء عملائنا</a></li> -->
+          </ul>
+        </div>
+
+        <!-- خدماتنا -->
+        <div class="footer-col">
+          <h4>خدماتنا</h4>
+          <ul class="footer-links">
+            <li><a href="#services">غسيـــــل البطانيــــــــات</a></li>
+            <li><a href="#services">غسيــــــــــل الملابـــــس</a></li>
+            <li><a href="#services">خدمـة القطاع الفندقـي</a></li>
+            <li><a href="#services">خــدمـــــــــة التعقيـــــــــم</a></li>
+            <li><a href="#services">خــدمـــــــــة التوصيــــــــل</a></li>
+          </ul>
+        </div>
+
+
+        <!-- تواصل معنا -->
+        <div class="footer-col">
+          <h4>تواصل معنا</h4>
+          <p class="footer-contact">
+            <span class="icon" style="direction: rtl;"><i class="fa-solid fa-phone-flip"></i></span>
+            050 7324 12 (+966)
+          </p>
+          <p class="footer-contact">
+            <span class="icon"><i class="fa-solid fa-envelope"></i></span>
+            goldfastlaundries@gmail.com
+          </p>
+          <p class="footer-contact">
+            <span class="icon"><i class="fa-solid fa-location-dot"></i></span>
+            الخالدية – حي القمرة – بجوار المتوسطة الخامسة عشر للبنات
+          </p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="container">
+          <p>Copyright By Tabweeb © 2025. All Rights Reserved</p>
+        </div>
+      </div>
+    </footer>
+    <!-- Footer End -->
+
+
+
+
+    <script src="orbit.js"></script>
+    <script src="JS/components-loader.js"></script>
+    <script src="JS/script.js"></script>
+  </body>
+
+</html>
